@@ -1,0 +1,309 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #222;
+}
+
+.app {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+.dashboard-header {
+  background: #1e3a5f;
+  color: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  margin: 0 0 10px;
+}
+
+.dashboard-header p {
+  margin: 0;
+  color: #dbeafe;
+}
+
+.ticket-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.ticket-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.ticket-header,
+.ticket-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.ticket-header h3 {
+  font-size: 18px;
+}
+
+.ticket-footer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #666;
+}
+
+.priority {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.priority.high,
+.priority.critical {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.priority.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.priority.low {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.empty-message,
+.error-message {
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+}
+
+.ticket-form {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  border: 1px solid #ddd;
+}
+
+.ticket-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ticket-form input,
+.ticket-form textarea,
+.ticket-form select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.ticket-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.ticket-form button {
+  padding: 12px;
+  background: #1e3a5f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.success-message {
+  color: green;
+}
+
+.error-message {
+  color: red;
+}
+
+.filter-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.filter-container select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+}
+
+.filter-container label {
+  font-weight: bold;
+}
+
+.ticket-count {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.ticket-card button {
+  margin-top: 15px;
+  padding: 9px 15px;
+  background: #1e3a5f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.ticket-card button:hover {
+  background: #294f7c;
+}
+
+.ticket-details {
+  margin-top: 15px;
+  padding: 15px;
+  background: #f4f6f9;
+  border-radius: 8px;
+}
+
+.ticket-details h4 {
+  margin-top: 0;
+}
+
+.ticket-details p {
+  font-size: 14px;
+}
+
+.edit-form {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f4f6f9;
+  border-radius: 8px;
+}
+
+.edit-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.edit-form input,
+.edit-form textarea,
+.edit-form select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.edit-form textarea {
+  min-height: 80px;
+}
+
+.edit-form button {
+  background: #166534;
+}
+
+.delete-button {
+  background: #dc2626 !important;
+  color: white;
+  border: none;
+  padding: 9px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #991b1b !important;
+}
+
+.comment-form {
+  margin-top: 20px;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.comment-form h4 {
+  margin: 0 0 16px;
+  font-size: 17px;
+  color: #1e293b;
+}
+
+.comment-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.comment-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+.comment-form input,
+.comment-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.comment-form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.comment-form input:focus,
+.comment-form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.comment-form button {
+  align-self: flex-end;
+  padding: 10px 18px;
+  background: #1e3a5f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.comment-form button:hover {
+  background: #294d78;
+}
+
+.comment-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.comment-form .error-message {
+  color: #dc2626;
+  font-size: 13px;
+}
